@@ -32,7 +32,7 @@ Welcome to the `markdown-slugger` Wiki 👋
     
 * [Working with TOCs](https://github.com/astrapi69/markdown-slugger/wiki/Table-of-Contents-Generation)
     
-* [Anchor Injection](https://github.com/astrapi69/markdown-slugger/wiki/Anchor-ID-Injection)
+* [Anchor Injection](https://github.com/astrapi69/markdown-slugger/wiki/Anchor%E2%80%90ID-Injection)
     
 * [Regex-Free Mode](https://github.com/astrapi69/markdown-slugger/wiki/Regex-Free-Parsing)
     
