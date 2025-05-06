@@ -110,10 +110,10 @@ void testPromptAdviceLanguage() throws IOException {
 
 ## Authors
 
-Maintained by [[Asterios Raptis](https://github.com/astrapi69)](https://github.com/astrapi69) with contributions by ChatGPT-assisted prompt engineering.
+Maintained by [Asterios Raptis](https://github.com/astrapi69) with contributions by ChatGPT-assisted prompt engineering.
 
 ---
 
 ## License
 
-MIT or Apache 2.0, depending on repository context
+MIT
