@@ -34,7 +34,7 @@ Welcome to the `markdown-slugger` Wiki 👋
     
 * [Anchor Injection](https://github.com/astrapi69/markdown-slugger/wiki/Anchor%E2%80%90ID-Injection)
     
-* [Regex-Free Mode](https://github.com/astrapi69/markdown-slugger/wiki/Regex-Free-Parsing)
+* [Regex-Free Mode](https://github.com/astrapi69/markdown-slugger/wiki/%E2%9A%A1-Regex%E2%80%90Free-Parsing)
     
 * [Testing Utilities](https://github.com/astrapi69/markdown-slugger/wiki/Testing-Heading-Conversion)
     
