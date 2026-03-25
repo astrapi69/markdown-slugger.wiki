@@ -8,7 +8,9 @@ or string.
 
 ```java
 List<String> toc = MarkdownAnchorFixer.generateMarkdownToc(Paths.get("chapter-04.md"), config);
-toc.forEach(System.out::println);
+toc.
+
+forEach(System.out::println);
 ```
 
 This reads the Markdown file, detects all heading lines, generates a slugified anchor for each, and returns a
@@ -32,5 +34,7 @@ You can also test TOC generation for individual headings, useful in unit tests:
 ```java
 String line = "### ✎ Exemple 1 : Élargir son vocabulaire";
 List<String> toc = MarkdownAnchorFixer.generateMarkdownTocWithoutRegex(List.of(line), config);
-System.out.println(toc.get(0)); // prints "- [Exemple 1 : Élargir son vocabulaire](#exemple-1-elargir-son-vocabulaire)"
+System.out.
+
+println(toc.get(0)); // prints "- [Exemple 1 : Élargir son vocabulaire](#exemple-1-elargir-son-vocabulaire)"
 ```

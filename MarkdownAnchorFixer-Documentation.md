@@ -57,15 +57,15 @@ Example configuration:
 
 ```java
 SlugifyConfig config = SlugifyConfig.builder()
-    .replacementRules(SlugifyConfig.DEFAULT_REPLACEMENT_RULES)
-    .toLowerCase(true)
-    .stripNonAlphanumeric(true)
-    .removeAccents(true)
-    .collapseDashes(true)
-    .whitespaceReplacement("-")
-    .trimEdges(true)
-    .allowedCharactersRegex("[^a-z0-9\\s-]")
-    .build();
+        .replacementRules(SlugifyConfig.DEFAULT_REPLACEMENT_RULES)
+        .toLowerCase(true)
+        .stripNonAlphanumeric(true)
+        .removeAccents(true)
+        .collapseDashes(true)
+        .whitespaceReplacement("-")
+        .trimEdges(true)
+        .allowedCharactersRegex("[^a-z0-9\\s-]")
+        .build();
 ```
 
 ---
@@ -81,6 +81,7 @@ public static String addMissingHeadingIdToLine(String line, SlugifyConfig config
 Unit-testable method for checking single lines of Markdown.
 
 ```java
+
 @Test
 void testPromptAdviceLanguage() throws IOException {
     String line = "### \u2713 Conseils pour les prompts d'apprentissage de langue";
