@@ -1,6 +1,7 @@
 ### Overview
 
-The `markdown-slugger` library includes tools and helper methods to test how individual Markdown headings are processed — especially useful for debugging slug generation and anchor injection.
+The `markdown-slugger` library includes tools and helper methods to test how individual Markdown headings are
+processed — especially useful for debugging slug generation and anchor injection.
 
 * * *
 
@@ -8,13 +9,12 @@ The `markdown-slugger` library includes tools and helper methods to test how ind
 --------------------------------
 
 * Isolate issues in slug creation
-    
+
 * Validate special characters and emoji handling
-    
+
 * Check edge cases like duplicated headings or non-Latin scripts
-    
+
 * Automate regression testing for large content sets
-    
 
 * * *
 

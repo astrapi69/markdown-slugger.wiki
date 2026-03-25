@@ -1,7 +1,8 @@
 🔗 Injecting Anchor IDs
 -----------------------
 
-To ensure compatibility with tools like **Pandoc**, **EPUB converters**, and Markdown parsers that rely on `{#...}` fragment identifiers, you can inject missing anchor IDs directly into your Markdown headings.
+To ensure compatibility with tools like **Pandoc**, **EPUB converters**, and Markdown parsers that rely on `{#...}`
+fragment identifiers, you can inject missing anchor IDs directly into your Markdown headings.
 
 ### 🛠 Add missing heading IDs in-place
 
@@ -14,13 +15,12 @@ MarkdownAnchorFixer.addMissingHeadingIdsInPlace(Paths.get("chapter-04.md"), conf
 This will:
 
 * Read all lines from the file
-    
+
 * Detect headings without fragment identifiers
-    
+
 * Generate consistent, slugified anchors (based on your `SlugifyConfig`)
-    
+
 * Append `{#...}` to headings in-place
-    
 
 ### ✅ Behavior example
 

@@ -6,7 +6,8 @@ This section covers deeper features and design considerations when using **markd
 
 ## Custom Slug Strategies
 
-While the default `SlugifyConfig` works for many use cases, you can define your own slug strategy by implementing the `SlugStrategy` interface.
+While the default `SlugifyConfig` works for many use cases, you can define your own slug strategy by implementing the
+`SlugStrategy` interface.
 
 ### Example
 
@@ -35,10 +36,10 @@ MarkdownProcessor processor = MarkdownProcessor.defaultPipeline(new CustomSlugSt
 
 ```java
 MarkdownProcessor processor = new MarkdownProcessor.Builder()
-    .addStep(new HeadingExtractor())
-    .addStep(new CustomTocGenerator())
-    .addStep(new AnchorIdInjector())
-    .build();
+        .addStep(new HeadingExtractor())
+        .addStep(new CustomTocGenerator())
+        .addStep(new AnchorIdInjector())
+        .build();
 ```
 
 You can reuse, replace, or omit built-in steps as needed.
@@ -51,12 +52,12 @@ If you're targeting GitHub-style heading links, configure your `SlugifyConfig` a
 
 ```java
 SlugifyConfig githubStyle = SlugifyConfig.builder()
-    .toLowerCase(true)
-    .removeAccents(true)
-    .stripNonAlphanumeric(true)
-    .whitespaceReplacement("-")
-    .collapseDashes(true)
-    .build();
+        .toLowerCase(true)
+        .removeAccents(true)
+        .stripNonAlphanumeric(true)
+        .whitespaceReplacement("-")
+        .collapseDashes(true)
+        .build();
 ```
 
 This mimics the behavior of GitHub's Markdown rendering engine.
@@ -65,7 +66,8 @@ This mimics the behavior of GitHub's Markdown rendering engine.
 
 ## EPUB Compatibility
 
-To avoid EPUBCheck issues like `RSC-012`, `markdown-slugger` injects `{#anchor}` IDs for every heading. This ensures compatibility with Pandoc conversions.
+To avoid EPUBCheck issues like `RSC-012`, `markdown-slugger` injects `{#anchor}` IDs for every heading. This ensures
+compatibility with Pandoc conversions.
 
 Make sure to call `AnchorIdInjector` as part of your processing pipeline.
 
@@ -73,16 +75,23 @@ Make sure to call `AnchorIdInjector` as part of your processing pipeline.
 
 ## Dry-Run Support
 
-Use the `MarkdownContext.dryRun = true` flag if you want to preview TOCs or anchor changes without modifying the original content.
+Use the `MarkdownContext.dryRun = true` flag if you want to preview TOCs or anchor changes without modifying the
+original content.
 
 ### Example
 
 ```java
 MarkdownContext ctx = new MarkdownContext();
-ctx.dryRun = true;
-ctx.originalContent = Files.readString(Path.of("chapter-04.md"));
-processor.process(ctx);
-System.out.println(ctx.result);
+ctx.dryRun =true;
+ctx.originalContent =Files.
+
+readString(Path.of("chapter-04.md"));
+        processor.
+
+process(ctx);
+System.out.
+
+println(ctx.result);
 ```
 
 This is useful for testing, previewing, or CI pipelines.

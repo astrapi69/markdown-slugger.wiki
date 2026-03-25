@@ -3,17 +3,16 @@
 <hr>
 <h2>🔧 Fields in <code inline="">SlugifyConfig</code></h2>
 
-Field | Description
--- | --
-replacementRules | A list of ReplacementRule used to replace specific characters or emojis
-toLowerCase | Convert the slug to lowercase
-stripNonAlphanumeric | Remove all characters except letters and numbers (after replacement phase)
-removeAccents | Normalize and remove accented characters (e.g., é → e)
-collapseDashes | Collapse multiple - into a single one
-whitespaceReplacement | Replace spaces with this character (commonly - or _)
-trimEdges | Trim leading and trailing dashes
-allowedCharactersRegex | Whitelist regex for allowed characters in final output
-
+ Field                  | Description                                                                
+------------------------|----------------------------------------------------------------------------
+ replacementRules       | A list of ReplacementRule used to replace specific characters or emojis    
+ toLowerCase            | Convert the slug to lowercase                                              
+ stripNonAlphanumeric   | Remove all characters except letters and numbers (after replacement phase) 
+ removeAccents          | Normalize and remove accented characters (e.g., é → e)                     
+ collapseDashes         | Collapse multiple - into a single one                                      
+ whitespaceReplacement  | Replace spaces with this character (commonly - or _)                       
+ trimEdges              | Trim leading and trailing dashes                                           
+ allowedCharactersRegex | Whitelist regex for allowed characters in final output                     
 
 <hr>
 <h2>✅ Example Configuration</h2>
@@ -53,10 +52,10 @@ allowedCharactersRegex | Whitelist regex for allowed characters in final output
 );
 
 SlugifyConfig config = SlugifyConfig.builder()
-    .replacementRules(customRules)
-    .toLowerCase(true)
-    .stripNonAlphanumeric(true)
-    .build();
+.replacementRules(customRules)
+.toLowerCase(true)
+.stripNonAlphanumeric(true)
+.build();
 </code></pre>
 <hr>
 <h2>🔬 Testing and Fine-Tuning</h2>

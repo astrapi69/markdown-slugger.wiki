@@ -1,6 +1,8 @@
 ## Overview
 
-`MarkdownAnchorFixer` is a utility class for processing Markdown documents to ensure all headings have appropriate anchor IDs and to generate nested tables of contents (TOC) with normalized, slugified links. It also supports custom slugification rules including symbol and emoji normalization for print-safe or platform-specific output.
+`MarkdownAnchorFixer` is a utility class for processing Markdown documents to ensure all headings have appropriate
+anchor IDs and to generate nested tables of contents (TOC) with normalized, slugified links. It also supports custom
+slugification rules including symbol and emoji normalization for print-safe or platform-specific output.
 
 ---
 
@@ -8,7 +10,8 @@
 
 ### ✅ Add Missing Heading IDs
 
-Automatically adds `{#...}` anchor IDs to Markdown heading lines (`#` to `######`) that are missing them. Anchor IDs are derived from the heading text using a configurable slugification strategy.
+Automatically adds `{#...}` anchor IDs to Markdown heading lines (`#` to `######`) that are missing them. Anchor IDs are
+derived from the heading text using a configurable slugification strategy.
 
 ```java
 public static void addMissingHeadingIdsInPlace(Path path, SlugifyConfig config) throws IOException

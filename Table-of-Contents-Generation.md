@@ -1,7 +1,8 @@
 🧭 Working with TOCs
 --------------------
 
-The **markdown-slugger** library allows you to easily generate nested Markdown tables of contents (TOCs) from any file or string.
+The **markdown-slugger** library allows you to easily generate nested Markdown tables of contents (TOCs) from any file
+or string.
 
 ### ✅ Generate a TOC from a file
 
@@ -10,7 +11,8 @@ List<String> toc = MarkdownAnchorFixer.generateMarkdownToc(Paths.get("chapter-04
 toc.forEach(System.out::println);
 ```
 
-This reads the Markdown file, detects all heading lines, generates a slugified anchor for each, and returns a well-indented TOC with clickable links.
+This reads the Markdown file, detects all heading lines, generates a slugified anchor for each, and returns a
+well-indented TOC with clickable links.
 
 ### 🪄 Generate TOC without regex
 

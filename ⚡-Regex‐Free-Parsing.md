@@ -1,6 +1,7 @@
 ### Overview
 
-In performance-critical or restricted environments, regular expressions can introduce overhead or complexity. `markdown-slugger` offers a **regex-free** alternative for parsing and processing Markdown headings.
+In performance-critical or restricted environments, regular expressions can introduce overhead or complexity.
+`markdown-slugger` offers a **regex-free** alternative for parsing and processing Markdown headings.
 
 * * *
 
@@ -8,18 +9,18 @@ In performance-critical or restricted environments, regular expressions can intr
 ------------------------------
 
 * You want faster processing on large Markdown files
-    
+
 * You need simpler, more maintainable parsing logic
-    
+
 * You're running in environments with limited regex support (e.g., certain embedded systems)
-    
 
 * * *
 
 🚫 No Regex? No Problem
 -----------------------
 
-The method `generateMarkdownTocWithoutRegex(...)` provides a faster and simpler alternative to traditional heading detection with regex:
+The method `generateMarkdownTocWithoutRegex(...)` provides a faster and simpler alternative to traditional heading
+detection with regex:
 
 ```java
 List<String> lines = Files.readAllLines(Paths.get("chapter-04.md"));
@@ -53,8 +54,8 @@ The output TOC entry will be:
 The regex-free mode integrates seamlessly with:
 
 * `SlugifyConfig` for custom replacements
-    
+
 * In-place heading anchor injection
-    
+
 * Line-level unit testing
     
