@@ -14,7 +14,7 @@ While the default `SlugifyConfig` works for many use cases, you can define your 
 ```java
 public class CustomSlugStrategy implements SlugStrategy {
     @Override
-    public String toFragmentId(String heading) {
+    public String toSlug(String heading) {
         return heading.trim().toUpperCase().replace(" ", "_");
     }
 }
@@ -35,10 +35,25 @@ MarkdownProcessor processor = MarkdownProcessor.defaultPipeline(new CustomSlugSt
 ### Example
 
 ```java
-MarkdownProcessor processor = new MarkdownProcessor.Builder()
-        .addStep(new HeadingExtractor())
-        .addStep(new CustomTocGenerator())
-        .addStep(new AnchorIdInjector())
+MarkdownProcessor processor = new MarkdownProcessor();
+processor.
+
+addStep(new HeadingExtractor())
+        .
+
+addStep(new CustomTocGenerator())
+        .
+
+addStep(new AnchorIdInjector());
+```
+
+Or use the Lombok builder directly:
+
+```java
+MarkdownProcessor processor = MarkdownProcessor.builder()
+        .step(new HeadingExtractor())
+        .step(new CustomTocGenerator())
+        .step(new AnchorIdInjector())
         .build();
 ```
 
@@ -73,25 +88,33 @@ Make sure to call `AnchorIdInjector` as part of your processing pipeline.
 
 ---
 
-## Dry-Run Support
+## Preview TOC Without Modifying Files
 
-Use the `MarkdownContext.dryRun = true` flag if you want to preview TOCs or anchor changes without modifying the
-original content.
+Use `addMissingHeadingIds(Path, SlugifyConfig)` to get the updated content as a `String` without writing back to disk,
+or process lines in memory:
 
 ### Example
 
 ```java
 MarkdownContext ctx = new MarkdownContext();
-ctx.dryRun =true;
-ctx.originalContent =Files.
+ctx.
 
-readString(Path.of("chapter-04.md"));
+setOriginalContent(Files.readString(Path.of("chapter-04.md")));
         processor.
 
 process(ctx);
+
+// Preview the generated TOC
 System.out.
 
-println(ctx.result);
+println(ctx.getToc());
+
+// Preview the processed lines with injected anchor IDs
+        ctx.
+
+getProcessedLines().
+
+forEach(System.out::println);
 ```
 
 This is useful for testing, previewing, or CI pipelines.
